@@ -72,7 +72,7 @@ Music Player Pro
 ├── script.js
 │
 └── assets
-    ├── audio
+    ├── songs
     │   ├── song1.mp3
     │   ├── song2.mp3
     │   ├── song3.mp3
@@ -102,11 +102,11 @@ git clone https://github.com/Tejas-Web-Design/HorizonTechX_Music-Player-using-Ja
 3. Make sure the following folders exist.
 
 ```
-assets/audio
+assets/songs
 assets/images
 ```
 
-4. Add your music files inside the **audio** folder.
+4. Add your music files inside the **songs** folder.
 
 5. Open **index.html** in your browser.
 
